@@ -1,0 +1,55 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/uk-to-ghana", "permanent": false },
+    { "source": "/tracking", "destination": "/shipment-tracking", "permanent": false },
+    { "source": "/login", "destination": "/sign-in", "permanent": false },
+    { "source": "/register", "destination": "/create-account", "permanent": false },
+    { "source": "/dashboard", "destination": "/customer-dashboard", "permanent": false }
+  ],
+  "rewrites": [
+    {
+      "source": "/uk-to-ghana",
+      "destination": "/uk-to-ghana/index.html"
+    },
+    {
+      "source": "/ghana-to-uk",
+      "destination": "/ghana-to-uk/index.html"
+    },
+    { "source": "/instant-quote", "destination": "/instant-quote/index.html" },
+    { "source": "/sea-freight", "destination": "/sea-freight/index.html" },
+    { "source": "/air-freight", "destination": "/air-freight/index.html" },
+    { "source": "/shipment-tracking", "destination": "/shipment-tracking/index.html" },
+    { "source": "/customer-dashboard", "destination": "/customer-dashboard/index.html" },
+    { "source": "/sign-in", "destination": "/sign-in/index.html" },
+    { "source": "/create-account", "destination": "/create-account/index.html" },
+    { "source": "/account", "destination": "/account/index.html" },
+    { "source": "/my-shipments", "destination": "/my-shipments/index.html" },
+    { "source": "/new-shipment", "destination": "/new-shipment/index.html" },
+    { "source": "/packing-guide", "destination": "/packing-guide/index.html" },
+    { "source": "/help-centre", "destination": "/help-centre/index.html" },
+    {
+      "source": "/privacy-policy",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/thank-you",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    }
+  ],
+  "installCommand": "npm install --ignore-scripts"
+}
